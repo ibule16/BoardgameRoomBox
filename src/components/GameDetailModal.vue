@@ -212,6 +212,7 @@ defineEmits(['close', 'reserve', 'edit', 'delete'])
 
 .detail-section h4 {
   margin: 1px 0 8px 0;
+  padding-left: 18px;
   font-size: 0.84rem;
   font-weight: 700;
   color: #eeeeee;
@@ -222,6 +223,7 @@ defineEmits(['close', 'reserve', 'edit', 'delete'])
 
 .description {
   margin: 0;
+  padding-left: 45px;
   font-size: 0.92rem;
   line-height: 1.65;
   color: #e0e0e0;
@@ -229,7 +231,7 @@ defineEmits(['close', 'reserve', 'edit', 'delete'])
 
 .features-list {
   margin: 0;
-  padding-left: 20px;
+  padding-left: 45px;
   font-size: 0.88rem;
   color: #e2e2e2;
   line-height: 1.6;
