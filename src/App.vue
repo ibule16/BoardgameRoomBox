@@ -2233,7 +2233,7 @@ body::-webkit-scrollbar-thumb:hover,
 .theme-root .form-modal-overlay,
 .theme-root [class*="modal-backdrop"],
 .theme-root [class*="modal-mask"] {
-  background: rgba(15, 23, 42, 0.35) !important;
+  background: rgba(37, 37, 37, 0.35) !important;
   backdrop-filter: blur(4px);
 }
 
