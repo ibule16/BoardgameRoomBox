@@ -238,7 +238,7 @@ defineEmits(['close', 'reserve', 'edit', 'delete'])
 }
 
 .features-list li {
-  margin-bottom: 6px;
+  margin-bottom: 15px;;
 }
 
 .modal-actions {
